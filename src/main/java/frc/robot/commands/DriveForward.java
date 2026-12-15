@@ -21,6 +21,7 @@ public class DriveForward extends Command {
   @Override
   public void initialize() {
     timer.restart();
+    System.out.println("Autonomous started");
   }
 
   @Override

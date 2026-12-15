@@ -26,6 +26,12 @@ public class RobotContainer {
    *
    * @return the command to run in autonomous
    */
+  public RobotContainer() {
+    driveTrainSubsystem.setDefaultCommand(
+        driveTrainSubsystem.run(
+            () -> driveTrainSubsystem.tankDrive(0, 0)));
+  }
+
   public Command getAutonomousCommand() {
     return new DriveForward(driveTrainSubsystem);// drives the robot forward
   }
